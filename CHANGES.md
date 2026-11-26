@@ -6,16 +6,30 @@
 
 ## Upcoming Changes
 
- - N/A
+- N/A
 
 ## Current Version
+
+### v1.0.0
+
+-
+
+## Past Versions
+
+### v0.4.0, 2026-10-14
+
+ - Breaking change: direct calls to `xray.inspect()` and `xray.cli()`
+   now require `await`.
+ - Replaced Requests with async httpx2 downloads, with HTTP/2 and redirects
+   enabled and the existing 10-second timeout preserved.
+ - Update development dependencies, pre-commit hooks, and GitHub Actions.
+ - Added support for Python 3.15.
+ - Dropped support for Python 3.10.
 
 ### v0.3.6, 2025-12-24
 
  - Happy holidays
  - Fixes CLI export to be JSON not Python object ([issue](https://github.com/freelawproject/x-ray/issues/189))
-
-## Past Versions
 
 ### v0.3.5, 2025-12-08
 

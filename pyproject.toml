@@ -6,10 +6,10 @@ requires = [
 
 [project]
 name = "x-ray"
-version = "0.3.6"
+version = "0.4.0"
 description = "A library and microservice to find bad redactions in PDFs"
 authors = [{ name = "Free Law Project", email = "info@free.law" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 readme = "README.md"
 license = "BSD-2-Clause"
 keywords = [
@@ -24,18 +24,18 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
     "PyMuPDF==1.24.14",
-    "requests>=2.26.0",
+    "httpx2[http2]>=2.13.1",
 ]
 
 urls.Homepage = "https://free.law/projects/x-ray"
@@ -47,15 +47,14 @@ urls.Issues = "https://github.com/freelawproject/x-ray/issues"
 urls.Funding = "https://www.courtlistener.com/donate/?referrer=pypi-xray"
 
 [project.scripts]
-xray = "xray.__init__:cli"
+xray = "xray.__main__:main"
 
 [dependency-groups]
 dev = [
-    "mypy>=0.910",
-    "wheel>=0.38.2",
-    "pre-commit>=3.3.3",
-    "ipython>=8.12.0",
-    "types-requests>=2.26.0",
+    "mypy>=2.4.0",
+    "wheel>=0.48.0",
+    "pre-commit>=4.6.2",
+    "ipython>=9.17.1",
 ]
 
 [tool.setuptools]
